@@ -1,105 +1,104 @@
-<div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Bernardo+%F0%9F%91%8B;Fullstack+Developer+from+Brazil+%F0%9F%87%A7%F0%9F%87%B7;PHP+%2F+Laravel+%7C+TypeScript+%7C+React;Always+building+something+%F0%9F%9A%80" alt="Typing SVG" />
-
-</div>
-
----
-
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  I build web applications with a focus on responsive design, clean architecture and scalable backends.<br>
-  Currently working with <strong>PHP/Laravel</strong>, <strong>TypeScript</strong>, and <strong>React</strong>.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B0764,100:A855F7&height=180&section=header&text=Bernardo%20Carneiro&fontSize=44&fontColor=E6EDF3&fontAlignY=36&desc=fullstack%20developer%20%E2%80%A2%20brazil&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="header" />
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bernardocm10&theme=tokyonight" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bernardocm10&theme=tokyonight" />
-
-</div>
-
-<div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=bernardocm10&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-
-  <br/>
-
-</div>
-
-
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-  **Frontend**
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript" title="TypeScript"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" title="JavaScript"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" title="React"/>
-  
-  **Backend**
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php" title="PHP"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel" title="Laravel"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java" title="Java"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs" title="Node.js"/>
-
-  **Databases & Infra**
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql" title="MySQL"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql" title="PostgreSQL"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis" title="Redis"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker" title="Docker"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" title="Git"/>
-
-</div>
-
----
-
-## 📬 Find me on
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/bernardo-carneiro-595779271/" style="text-decoration: none;">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin" />
-  </a>
-  <a href="mailto:bernardocm1089@gmail.com" style="text-decoration: none;">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail" />
-  </a>
-  <a href="https://www.youtube.com/@bedbiruta" style="text-decoration: none;">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube" />
-  </a>
-  <a href="https://www.instagram.com/bedbiruta/" style="text-decoration: none;">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram" />
-  </a>
-  <a href="https://www.twitch.tv/bedbiruta" style="text-decoration: none;">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch" />
-  </a>
-
-</div>
-
----
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/bernardocm10/bernardocm10/output/snake.svg" alt="Snake animation" />
-
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=bernardocm10&color=A855F7&style=flat-square" alt="profile views" />
-</div>
+ 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=560&lines=%3E+PHP+%2F+Laravel+%C2%B7+TypeScript+%C2%B7+React;%3E+clean+architecture+%26+scalable+backends;%3E+exploring+DevOps+%26+DevSecOps;%3E+always+building+something+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/bernardo-carneiro-595779271/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=A855F7" alt="LinkedIn" /></a>
+  <a href="mailto:bernardocm1089@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Gmail" /></a>
+  <a href="https://www.youtube.com/@bedbiruta"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=A855F7" alt="YouTube" /></a>
+  <a href="https://www.twitch.tv/bedbiruta"><img src="https://img.shields.io/badge/Twitch-0D1117?style=for-the-badge&logo=twitch&logoColor=A855F7" alt="Twitch" /></a>
+  <a href="https://www.instagram.com/bedbiruta/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=A855F7" alt="Instagram" /></a>
+</p>
+ 
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## `$ whoami`
+ 
+```php
+<?php
+ 
+namespace App\Developers;
+ 
+final class Bernardo extends Developer
+{
+    public string $role     = 'Fullstack Developer';
+    public string $location = 'Brazil 🇧🇷';
+ 
+    public array $stack = [
+        'backend'  => ['PHP', 'Laravel', 'Java', 'Node.js'],
+        'frontend' => ['TypeScript', 'React'],
+        'data'     => ['MySQL', 'PostgreSQL', 'Redis'],
+        'infra'    => ['Docker', 'Git', 'Linux'],
+    ];
+ 
+    public array $focus = [
+        'responsive web apps',
+        'clean architecture',
+        'scalable backends & real-time (WebSockets)',
+    ];
+ 
+    public array $currentlyLearning = ['DevOps', 'DevSecOps', 'AppSec'];
+ 
+    public function motto(): string
+    {
+        return 'Ship it, measure it, make it better.';
+    }
+}
+```
+ 
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+## `$ ls ~/stack`
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,nodejs&theme=dark" alt="backend" /><br/>
+  <sub><code>backend</code></sub>
+</p>
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css&theme=dark" alt="frontend" /><br/>
+  <sub><code>frontend</code></sub>
+</p>
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,github&theme=dark" alt="data & infra" /><br/>
+  <sub><code>data · infra · tooling</code></sub>
+</p>
+ 
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## `$ git log --stats`
+ 
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bernardocm10&theme=tokyonight" alt="stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bernardocm10&theme=tokyonight" alt="most commit language" />
+</p>
+ 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bernardocm10&hide_border=true&background=0D1117&stroke=3B0764&ring=A855F7&fire=A855F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A855F7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+</p>
+ 
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bernardocm10&bg_color=0D1117&color=C9D1D9&line=A855F7&point=E6EDF3&area=true&area_color=A855F7&hide_border=true&custom_title=commit%20activity" alt="activity graph" />
+</p>
+ 
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bernardocm10/bernardocm10/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bernardocm10/bernardocm10/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/bernardocm10/bernardocm10/output/snake-dark.svg" alt="snake eating my contributions" />
+  </picture>
+</p>
+ 
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bernardocm10&color=A855F7&style=flat-square&label=profile+views" alt="profile views" />
+</p>
+ 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:3B0764,100:0D1117&height=110&section=footer" width="100%" alt="footer" />
+</p>
+ 
