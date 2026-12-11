@@ -8,11 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bernardo-carneiro-595779271/"><img src="https://img.shields.io/badge/--linkedin-161618?style=for-the-badge&logo=linkedin&logoColor=A78BFA&labelColor=161618" alt="LinkedIn" /></a>
-  <a href="mailto:bernardocm1089@gmail.com"><img src="https://img.shields.io/badge/--mail-161618?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=161618" alt="Email" /></a>
-  <a href="https://www.youtube.com/@bedbiruta"><img src="https://img.shields.io/badge/--youtube-161618?style=for-the-badge&logo=youtube&logoColor=A78BFA&labelColor=161618" alt="YouTube" /></a>
-  <a href="https://www.twitch.tv/bedbiruta"><img src="https://img.shields.io/badge/--twitch-161618?style=for-the-badge&logo=twitch&logoColor=A78BFA&labelColor=161618" alt="Twitch" /></a>
-  <a href="https://www.instagram.com/bedbiruta/"><img src="https://img.shields.io/badge/--instagram-161618?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=161618" alt="Instagram" /></a>
+    <a href="https://www.linkedin.com/in/bernardo-carneiro-595779271/"><img src="https://img.shields.io/badge/linkedin-161618?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIgZmlsbD0iI0E3OEJGQSIvPjxyZWN0IHg9IjIuOCIgeT0iOSIgd2lkdGg9IjQuNCIgaGVpZ2h0PSIxMiIgZmlsbD0iI0E3OEJGQSIvPjxwYXRoIGZpbGw9IiNBNzhCRkEiIGQ9Ik0xMCA5aDQuMXYxLjljLjYtMS4xIDIuMS0yLjIgNC4yLTIuMiAzLjggMCA0LjUgMi41IDQuNSA1LjdWMjFoLTQuNHYtNS45YzAtMS42LS4xLTMuNC0yLjItMy40cy0yLjQgMS42LTIuNCAzLjNWMjFIMTB6Ii8%2BPC9zdmc%2B&labelColor=161618" alt="LinkedIn" /></a>
+  <a href="mailto:bernardocm1089@gmail.com"><img src="https://img.shields.io/badge/mail-161618?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=161618" alt="Email" /></a>
+  <a href="https://www.youtube.com/@bedbiruta"><img src="https://img.shields.io/badge/youtube-161618?style=for-the-badge&logo=youtube&logoColor=A78BFA&labelColor=161618" alt="YouTube" /></a>
+  <a href="https://www.twitch.tv/bedbiruta"><img src="https://img.shields.io/badge/twitch-161618?style=for-the-badge&logo=twitch&logoColor=A78BFA&labelColor=161618" alt="Twitch" /></a>
+  <a href="https://www.instagram.com/bedbiruta/"><img src="https://img.shields.io/badge/instagram-161618?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=161618" alt="Instagram" /></a>
+
 </p>
 
 <br/>
